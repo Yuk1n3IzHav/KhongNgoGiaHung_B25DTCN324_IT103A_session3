@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tạo form thu thập thông tin CCCD</title>
+</head>
+
+<body>
+    <form>
+        <table>
+            <tr>
+                <td>Họ và tên:</td>
+                <td><input type="text" name="name"></td>
+            </tr>
+
+            <tr>
+                <td>Ngày sinh:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+
+            <tr>
+                <td>Giới tính:</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Nam
+                    <input type="radio" name="gender" value="female"> Nữ
+                </td>
+            </tr>
+
+            <tr>
+                <td>Số CCCD:</td>
+                <td><input type="number" name="CCCD"></td>
+            </tr>
+
+            <tr>
+                <td>Ngày cấp:</td>
+                <td><input type="date" name="doi"></td>
+            </tr>
+
+            <tr>
+                <td>Nơi cấp:</td>
+                <td><input type="text" name="ia"></td>
+            </tr>
+
+            <tr>
+                <td>Số điện thoại:</td>
+                <td><input type="tel" name="phonenumber"></td>
+            </tr>
+
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td>Địa chỉ thường trú:</td>
+                <td><textarea name="paddress" rows="2" cols="25"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Địa chỉ tạm trú:</td>
+                <td><textarea name="taddress" rows="2" cols="25"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Loại CCCD:</td>
+                <td>
+                    <input type="radio" name="toc" value="new"> CCCD mới
+                    <input type="radio" name="toc" value="old"> CCCD cũ
+                </td>
+            </tr>
+
+            <tr>
+                <td>Dân tộc:</td>
+                <td><input type="text" name="nation"></td>
+            </tr>
+
+            <tr>
+                <td>Tôn giáo:</td>
+                <td><input type="text" name="religion"></td>
+            </tr>
+
+            <tr>
+                <td>Quốc tịch:</td>
+                <td><input type="text" name="nationality" value="Việt Nam"></td>
+            </tr>
+
+            <tr>
+                <td>Họ tên cha/mẹ:</td>
+                <td><input type="text" name="nop"></td>
+            </tr>
+
+            <tr>
+                <td>Số CCCD/CMND cha/mẹ:</td>
+                <td><input type="number" name="nocp"></td>
+            </tr>
+
+            <tr>
+                <td>Tỉnh/Thành phố:</td>
+                <td>
+                    <select name="por">
+                        <option value="" disabled selected>Chọn Tỉnh/Thành phố</option>
+                        <option value="HN">Hà Nội</option>
+                        <option value="HCM">TP. Hồ Chí Minh</option>
+                        <option value="TH">Thanh Hoá</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+        <button type="submit">Gửi thông tin</button>
+    </form>
+</body>
+</html>

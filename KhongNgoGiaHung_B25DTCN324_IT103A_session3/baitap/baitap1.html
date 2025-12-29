@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo form đặt lịch cơ bản</title>
+</head>
+<body>
+    <form>
+        <label for="fullname">Họ và tên:</label><br>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <label for="date">Chọn ngày giờ:</label><br>
+        <input type="date" id="date" name="date"><br><br>
+
+        <label for="service">Loại dịch vụ:</label>
+        <select id="service" name="service">
+            <option value="service1">Tư vấn học tập</option>
+            <option value="service2">Hướng nghiệp</option>
+        </select><br><br>
+
+        <label for="note">Ghi chú:</label>
+        <textarea id="note" name="note" rows="4" cols="15"></textarea><br><br>
+
+        <input type="submit" value="Đặt lịch"><br><br>
+        
+    </form>
+</body>
+</html>

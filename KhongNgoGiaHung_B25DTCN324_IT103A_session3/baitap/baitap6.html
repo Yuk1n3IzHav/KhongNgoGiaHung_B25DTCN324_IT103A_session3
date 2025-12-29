@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập form đăng ký thành viên CLB CEO</title>
+</head>
+
+<body>
+    <form action="#" method="post">
+        <table cellpadding="5">
+            <tr>
+                <td>Họ và tên:</td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td>Ngày sinh:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td>Giới tính:</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Nam
+                    <input type="radio" name="gender" value="female"> Nữ
+                </td>
+            </tr>
+            <tr>
+                <td>Số điện thoại:</td>
+                <td><input type="tel" name="phonenumber"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Tên công ty:</td>
+                <td><input type="text" name="noc"></td>
+            </tr>
+            <tr>
+                <td>Vai trò trong công ty:</td>
+                <td>
+                    <select name="role">
+                        <option value="CEO">Giám đốc điều hành (CEO)</option>
+                        <option value="Employee">Nhân viên</option>
+                        <option value="secretary">Thư ký</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Quy mô công ty:</td>
+                <td>
+                    <select name="scale">
+                        <option value="small">Doanh nghiệp nhỏ</option>
+                        <option value="normal">Doanh nghiệp bình thường</option>
+                        <option value="big">Doanh nghiệp lớn</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Ngành nghề công ty:</td>
+                <td><input type="text" name="job"></td>
+            </tr>
+            <tr>
+                <td>Lý do tham gia CLB:</td>
+                <td><textarea name="reason" rows="2" cols="25"></textarea></td>
+            </tr>
+            <tr>
+                <td>Kinh nghiệm lãnh đạo:</td>
+                <td><textarea name="experience" rows="2" cols="25"></textarea></td>
+            </tr>
+            <tr>
+                <td>Mục tiêu khi tham gia:</td>
+                <td><textarea name="goal" rows="2" cols="25"></textarea></td>
+            </tr>
+            <tr>
+                <td>Chương trình mong muốn:</td>
+                <td>
+                    <input type="checkbox" name="event" value="networking"> Networking
+                    <input type="checkbox" name="event" value="workshop"> Workshops
+                    <input type="checkbox" name="event" value="seminar"> Hội thảo
+                </td>
+            </tr>
+            <tr>
+                <td>Đăng ký nhận bản tin:</td>
+                <td>
+                    <input type="checkbox" name="subscribe" value="yes"> Có
+                </td>
+            </tr>
+        </table>
+        <button type="submit">Đăng ký hội viên</button>
+    </form>
+</body>
+
+</html>
